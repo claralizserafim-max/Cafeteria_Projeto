@@ -1,0 +1,12 @@
+body{
+    background-color: #D1F29B;
+}
+
+.nav-link{
+    color: #979797;
+}
+
+button{
+    background-color: #6BEACE;
+    -webkit-text-fill-color: white;
+}
